@@ -1,0 +1,28 @@
+# LangGraph / LangChain orchestration
+langgraph
+langgraph-supervisor
+langchain-core
+langchain-community
+langchain-huggingface
+
+# Local Hugging Face model runtime
+transformers
+torch
+accelerate
+
+# Database and HTTP utilities
+sqlalchemy
+requests
+
+# Web backend
+fastapi
+uvicorn
+
+# Configuration and schemas
+python-dotenv
+pydantic
+typing-extensions
+
+# Developer/test utilities
+ipython
+pytest
