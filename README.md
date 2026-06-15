@@ -1,6 +1,6 @@
 # Multi-Agent Music Store Support System
 
-A modular, supervisor-style LangGraph application built from the original notebook.
+A modular, supervisor-style LangGraph multi agent application.
 It uses a local Indian music store SQLite database, a small Hugging Face model,
 and three clearly named agent modules:
 
